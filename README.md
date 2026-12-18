@@ -42,21 +42,26 @@ Usage instructions are on each model page.
 
 ## See it in action
 
-**Eyes for a text-only model.** A 1.2B language model (LFM2.5) answers questions about a video it cannot see, because this
-model looks for it. Both together use 1.9 GB of memory.
+**Text on screen.** Type the words of a title and it takes you to them.
 
-![A text-only model answering questions about a video](media/eyes-for-a-text-model.gif)
+![Typing the words of a title and jumping to that second](media/text-on-screen.gif)
+
+| Recognise actions | Search a library of videos |
+|---|---|
+| <img src="media/actions.gif" width="400" alt="Recognising actions in short clips"> | <img src="media/search-a-library.gif" width="400" alt="Searching 13,748 videos with a sentence"> |
+| **Find similar videos** | **Teach it your own labels** |
+| <img src="media/similar-videos.gif" width="400" alt="Finding videos similar to one clip"> | <img src="media/your-own-labels.gif" width="400" alt="Learning four labels from five videos of each"> |
+| **Ask with your own options** | **Yes or no** |
+| <img src="media/your-own-options.gif" width="400" alt="Choosing from a written list of options"> | <img src="media/yes-or-no.gif" width="400" alt="Answering yes or no to a sentence about the video"> |
 
 **Emotions, second by second,** from four options written in plain English. AI-generated video by Javi Lopez, shown at 2x.
 
 ![Emotions read second by second in an AI-generated video](media/emotions.gif)
 
-**Search a library of videos, and recognise actions.**
+**Eyes for a text-only model.** A 1.2B language model (LFM2.5) answers questions about a video it cannot see, because this
+model looks for it. Both together use 1.9 GB of memory.
 
-<p>
-  <img src="media/search-a-library.gif" width="48%" alt="Searching 13,748 videos with a sentence">
-  <img src="media/actions.gif" width="48%" alt="Recognising actions in short clips">
-</p>
+![A text-only model answering questions about a video](media/eyes-for-a-text-model.gif)
 
 ## What you can use it for
 
