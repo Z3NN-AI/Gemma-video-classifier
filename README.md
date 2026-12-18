@@ -21,11 +21,15 @@ Usage instructions are on each model page.
 - **Runs fully on your own machine.** No internet, no API, and your videos never leave the device.
 - **Small and fast:** 304 M parameters, built from Google's
   [EmbeddingGemma 2](https://huggingface.co/google/embeddinggemma-2).
+- **Reads facial expressions** frame by frame across a whole video: happy, sad, angry, surprised, scared,
+  disgusted or neutral, in about 0.1 s per frame on a Mac mini M4
+  (MLX and PyTorch versions).
 
 ## What you can use it for
 
 - **Organise a video library:** tag every clip by what is happening in it.
 - **Search footage:** find the clips where someone is surfing, cooking or playing guitar.
+- **Follow reactions:** see how a face's expression changes over a video, second by second.
 - **Sports, fitness and hobby apps** that react to what the user is doing.
 - **Private, on-device video understanding** for apps that cannot send video to the cloud.
 
