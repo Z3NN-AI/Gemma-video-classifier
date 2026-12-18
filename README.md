@@ -2,6 +2,10 @@
 
 **Video in, action out: a small, fast video action classifier that runs on your own machine.**
 
+![Moment search: type a sentence and it jumps to that second of the video](media/moment-search.gif)
+
+*Moment search in a 15-minute video by Prince Canuma, "I Built a Free JARVIS That Controls My Entire Mac".*
+
 ## Download
 
 | Format | Runs on |
@@ -35,6 +39,24 @@ Usage instructions are on each model page.
 - **Reads facial expressions in close-ups**, frame by frame, when the face fills most of the picture: happy, sad, angry, surprised, scared,
   disgusted or neutral, in about 0.1 s per frame on a Mac mini M4
   (MLX and PyTorch versions).
+
+## See it in action
+
+**Eyes for a text-only model.** A 1.2B language model (LFM2.5) answers questions about a video it cannot see, because this
+model looks for it. Both together use 1.9 GB of memory.
+
+![A text-only model answering questions about a video](media/eyes-for-a-text-model.gif)
+
+**Emotions, second by second,** from four options written in plain English. AI-generated video by Javi Lopez, shown at 2x.
+
+![Emotions read second by second in an AI-generated video](media/emotions.gif)
+
+**Search a library of videos, and recognise actions.**
+
+<p>
+  <img src="media/search-a-library.gif" width="48%" alt="Searching 13,748 videos with a sentence">
+  <img src="media/actions.gif" width="48%" alt="Recognising actions in short clips">
+</p>
 
 ## What you can use it for
 
