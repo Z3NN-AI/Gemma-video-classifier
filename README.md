@@ -21,6 +21,12 @@ Usage instructions are on each model page.
 - **Runs fully on your own machine.** No internet, no API, and your videos never leave the device.
 - **Small and fast:** 304 M parameters, built from Google's
   [EmbeddingGemma 2](https://huggingface.co/google/embeddinggemma-2).
+- **Searches your videos by text:** type what you want to see, in English or Spanish, and it finds the clips. 94 % of
+  searches have a match in the top 10, and searching 13,748 indexed videos takes about 12 ms on a Mac mini M4
+  (MLX version).
+- **Learns your own labels from 5 example videos** of each, with no GPU training: 93 % accuracy with 5 labels, 85 %
+  with 20.
+- **Chooses from your own list of options**, on videos and images (MLX version).
 - **Reads facial expressions** frame by frame across a whole video: happy, sad, angry, surprised, scared,
   disgusted or neutral, in about 0.1 s per frame on a Mac mini M4
   (MLX and PyTorch versions).
@@ -28,6 +34,7 @@ Usage instructions are on each model page.
 ## What you can use it for
 
 - **Organise a video library:** tag every clip by what is happening in it.
+- **Sort by your own categories:** show it 5 videos of each and it files the rest.
 - **Search footage:** find the clips where someone is surfing, cooking or playing guitar.
 - **Follow reactions:** see how a face's expression changes over a video, second by second.
 - **Sports, fitness and hobby apps** that react to what the user is doing.
@@ -43,6 +50,27 @@ Measured on clips the model never saw during training:
 | Kinetics-700 (700 actions) | **60.0 %** | 83.2 % |
 
 Calibration error drops from 0.228 to **0.036** after calibration (0 is perfect).
+
+**New functions**, also on clips that were not used as examples:
+
+| Test | Accuracy |
+|---|---|
+| Text search over 17,531 videos: a match in the top 10 | **94 %** |
+| Text search over 17,531 videos: first result is right | **69 %** |
+| Your own labels, 5 example videos each, 5 labels | **93 %** |
+| Your own labels, 5 example videos each, 20 labels | **85 %** |
+
+**Images, choosing from a written list of options**, with no training on them (about 300 to 400 random images per test):
+
+| Test | Options | Top-1 |
+|---|---|---|
+| Objects (Caltech-101) | 101 | **89 %** |
+| Cat and dog breeds (Oxford-IIIT Pet) | 37 | **82 %** |
+| Sports | 100 | **77 %** |
+| Food dishes (Food-101) | 101 | **75 %** |
+| Places (SUN397) | 397 | **66 %** |
+
+Facial expressions, 7 classes: **56 %** on 700 small FER2013 faces (best on neutral, surprise and happy).
 
 ## Speed
 
