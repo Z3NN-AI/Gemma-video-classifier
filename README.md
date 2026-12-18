@@ -24,6 +24,9 @@ Usage instructions are on each model page.
 - **Searches your videos by text:** type what you want to see, in English or Spanish, and it finds the clips. 94 % of
   searches have a match in the top 10, and searching 13,748 indexed videos takes about 12 ms on a Mac mini M4
   (MLX version).
+- **Finds the exact moment in a video:** type "someone scoring a goal" and it gives you the second (MLX version).
+- **Finds similar videos:** give it one clip and it returns others of the same action.
+- **Answers yes or no** to a sentence such as "a person riding a horse" (MLX version).
 - **Learns your own labels from 5 example videos** of each, with no GPU training: 93 % accuracy with 5 labels, 85 %
   with 20.
 - **Chooses from your own list of options**, on videos and images (MLX version).
@@ -36,6 +39,7 @@ Usage instructions are on each model page.
 - **Organise a video library:** tag every clip by what is happening in it.
 - **Sort by your own categories:** show it 5 videos of each and it files the rest.
 - **Search footage:** find the clips where someone is surfing, cooking or playing guitar.
+- **Jump to a moment:** go straight to the goal, the jump or the fall in a video.
 - **Follow reactions:** see how the expression changes over a close-up video of a face, second by second.
 - **Sports, fitness and hobby apps** that react to what the user is doing.
 - **Private, on-device video understanding** for apps that cannot send video to the cloud.
@@ -59,6 +63,10 @@ Calibration error drops from 0.228 to **0.036** after calibration (0 is perfect)
 | Text search over 17,531 videos: first result is right | **69 %** |
 | Your own labels, 5 example videos each, 5 labels | **93 %** |
 | Your own labels, 5 example videos each, 20 labels | **85 %** |
+| Similar videos: one of the same action in the first 5 | **72 %** |
+| Finding the moment: right on the first try, 13 searches in a 1-minute video with 10 scenes | **13 of 13** |
+| Naming each scene of that video, from 20 written options | **9 of 10** |
+| Yes/no questions about the action | **79 %** |
 
 **Images, choosing from a written list of options**, with no training on them (about 300 to 400 random images per test):
 
@@ -72,6 +80,8 @@ Calibration error drops from 0.228 to **0.036** after calibration (0 is perfect)
 
 Facial expressions, 7 classes: **56 %** on 700 small FER2013 faces (best on neutral, surprise and happy).
 Use it on close-ups of a face: in wide shots it looks at the whole scene, not at the face.
+
+It also reads text on screen, so a caption can change the answer.
 
 ## Speed
 
