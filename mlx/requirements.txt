@@ -1,0 +1,6 @@
+mlx>=0.32.5
+mlx-vlm==0.8.5
+numpy
+pillow
+opencv-python
+tokenizers

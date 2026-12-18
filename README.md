@@ -14,7 +14,14 @@
 | [MLX fp16](https://huggingface.co/Z3NN001/Gemma-video-classifier-1-MLX-fp16) | Apple GPU (Mac) |
 | [PyTorch bf16](https://huggingface.co/Z3NN001/Gemma-video-classifier-1-pytorch-bf16) | NVIDIA GPU, Apple MPS or CPU |
 
-Usage instructions are on each model page.
+Usage instructions are on each model page. The code is also here, in [`mlx/`](mlx) and [`pytorch/`](pytorch). It needs the
+weights from Hugging Face: download a model and pass its folder with `--model`.
+
+```bash
+pip install -r mlx/requirements.txt
+huggingface-cli download Z3NN001/Gemma-video-classifier-1-MLX-fp16 --local-dir Gemma-video-classifier-1-MLX-fp16
+python mlx/decision_gemma_mlx.py classify clip.mp4 --model Gemma-video-classifier-1-MLX-fp16
+```
 
 ## What it does
 
