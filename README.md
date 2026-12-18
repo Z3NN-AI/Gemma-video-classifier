@@ -24,7 +24,9 @@ Usage instructions are on each model page.
 - **Searches your videos by text:** type what you want to see, in English or Spanish, and it finds the clips. 94 % of
   searches have a match in the top 10, and searching 13,748 indexed videos takes about 12 ms on a Mac mini M4
   (MLX version).
-- **Finds the exact moment in a video:** type "someone scoring a goal" and it gives you the second (MLX version).
+- **Moment search:** type "someone scoring a goal" and it gives you the second in the video (MLX version). On a Mac mini M4 it
+  prepares a 15-minute video once, in 2 min 26 s, and then each search takes about 8 ms.
+- **Finds text on screen:** type the words of a title, a sign or a caption and it takes you to them (MLX version).
 - **Finds similar videos:** give it one clip and it returns others of the same action.
 - **Answers yes or no** to a sentence such as "a person riding a horse" (MLX version).
 - **Learns your own labels from 5 example videos** of each, with no GPU training: 93 % accuracy with 5 labels, 85 %
@@ -65,6 +67,7 @@ Calibration error drops from 0.228 to **0.036** after calibration (0 is perfect)
 | Your own labels, 5 example videos each, 20 labels | **85 %** |
 | Similar videos: one of the same action in the first 5 | **72 %** |
 | Finding the moment: right on the first try, 13 searches in a 1-minute video with 10 scenes | **13 of 13** |
+| Finding on-screen titles by their words, in a 15-minute video | **5 of 5** |
 | Naming each scene of that video, from 20 written options | **9 of 10** |
 | Yes/no questions about the action | **79 %** |
 
@@ -81,7 +84,8 @@ Calibration error drops from 0.228 to **0.036** after calibration (0 is perfect)
 Facial expressions, 7 classes: **56 %** on 700 small FER2013 faces (best on neutral, surprise and happy).
 Use it on close-ups of a face: in wide shots it looks at the whole scene, not at the face.
 
-It also reads text on screen, so a caption can change the answer.
+It reads text on screen, so a caption can also change the answer. Moment search always returns its best match, even when
+the scene is not in the video.
 
 ## Speed
 
