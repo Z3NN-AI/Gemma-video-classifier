@@ -27,7 +27,7 @@ Usage instructions are on each model page.
 - **Learns your own labels from 5 example videos** of each, with no GPU training: 93 % accuracy with 5 labels, 85 %
   with 20.
 - **Chooses from your own list of options**, on videos and images (MLX version).
-- **Reads facial expressions** frame by frame across a whole video: happy, sad, angry, surprised, scared,
+- **Reads facial expressions in close-ups**, frame by frame, when the face fills most of the picture: happy, sad, angry, surprised, scared,
   disgusted or neutral, in about 0.1 s per frame on a Mac mini M4
   (MLX and PyTorch versions).
 
@@ -36,7 +36,7 @@ Usage instructions are on each model page.
 - **Organise a video library:** tag every clip by what is happening in it.
 - **Sort by your own categories:** show it 5 videos of each and it files the rest.
 - **Search footage:** find the clips where someone is surfing, cooking or playing guitar.
-- **Follow reactions:** see how a face's expression changes over a video, second by second.
+- **Follow reactions:** see how the expression changes over a close-up video of a face, second by second.
 - **Sports, fitness and hobby apps** that react to what the user is doing.
 - **Private, on-device video understanding** for apps that cannot send video to the cloud.
 
@@ -71,6 +71,7 @@ Calibration error drops from 0.228 to **0.036** after calibration (0 is perfect)
 | Places (SUN397) | 397 | **66 %** |
 
 Facial expressions, 7 classes: **56 %** on 700 small FER2013 faces (best on neutral, surprise and happy).
+Use it on close-ups of a face: in wide shots it looks at the whole scene, not at the face.
 
 ## Speed
 
