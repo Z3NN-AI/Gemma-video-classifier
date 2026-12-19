@@ -91,6 +91,9 @@ Measured on clips the model never saw during training:
 
 Calibration error drops from 0.228 to **0.036** after calibration (0 is perfect).
 
+The results above come from a head trained only on the training clips. The released head is trained on all
+47,286 clips.
+
 **New functions**, also on clips that were not used as examples:
 
 | Test | Accuracy |
