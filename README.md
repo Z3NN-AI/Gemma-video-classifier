@@ -19,7 +19,7 @@ weights from Hugging Face: download a model and pass its folder with `--model`.
 
 ```bash
 pip install -r mlx/requirements.txt
-huggingface-cli download Z3NN001/Gemma-video-classifier-1-MLX-fp16 --local-dir Gemma-video-classifier-1-MLX-fp16
+hf download Z3NN001/Gemma-video-classifier-1-MLX-fp16 --local-dir Gemma-video-classifier-1-MLX-fp16
 python mlx/decision_gemma_mlx.py classify clip.mp4 --model Gemma-video-classifier-1-MLX-fp16
 ```
 
